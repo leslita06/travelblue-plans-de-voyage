@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Travel Blue · Plans de voyage personnalisés</title>
+<meta name="description" content="Travel Blue : le plan de voyage de chaque voyageur, jour par jour, mis à jour en direct, et le plan de groupe de chaque séminaire.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1d3a56">
+<link rel="icon" type="image/png" href="assets/img/symbole-navy.png">
+<link rel="preload" href="assets/Inter.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body>
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="https://travelblue.fr" target="_blank" rel="noopener"><img src="assets/img/logo-blanc.png" alt="Travel Blue" width="120" height="67"></a>
+    <a class="top-wa" href="https://wa.me/2250713031153" target="_blank" rel="noopener"><i data-i="headset"></i><span>Assistance 24/7</span></a>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Plans">
+    <a href="#plan" data-v="plan"><i data-i="plane"></i><span>Mme Touré</span></a>
+    <a href="#mise-a-jour" data-v="mise-a-jour"><i data-i="refresh-cw"></i><span>Mise à jour</span><b class="dot-new" aria-hidden="true"></b></a>
+    <a href="#seminaire" data-v="seminaire"><i data-i="users"></i><span>Séminaire</span></a>
+    <a href="#preferences" data-v="preferences"><i data-i="sliders-horizontal"></i><span>Préférences</span></a>
+  </nav>
+</header>
+
+<main>
+  <section class="view" id="v-plan" data-v="plan"></section>
+  <section class="view" id="v-mise-a-jour" data-v="mise-a-jour"></section>
+  <section class="view" id="v-seminaire" data-v="seminaire"></section>
+  <section class="view" id="v-preferences" data-v="preferences"></section>
+</main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-bg" data-close></div>
+  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheet-t">
+    <button class="sheet-x" data-close aria-label="Fermer"><i data-i="x"></i></button>
+    <div id="sheet-c"></div>
+  </div>
+</div>
+
+<footer class="foot">
+  <img src="assets/img/logo-navy.png" alt="Travel Blue" width="96" height="53">
+  <p>Agence de voyage d’affaires · Abidjan · <a href="https://travelblue.fr" target="_blank" rel="noopener">travelblue.fr</a></p>
+  <p>Assistance WhatsApp 24/7 : <a href="https://wa.me/2250713031153" target="_blank" rel="noopener">+225 07 13 03 11 53</a> · Montants en FCFA TTC</p>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/2250713031153" target="_blank" rel="noopener" aria-label="Écrire à Travel Blue sur WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.22 1.36.19 1.87.12.57-.09 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35M12.05 21.79h-.01a9.9 9.9 0 0 1-5.03-1.38l-.36-.21-3.74.98 1-3.65-.24-.37a9.86 9.86 0 0 1-1.51-5.26c0-5.45 4.44-9.88 9.9-9.88 2.64 0 5.12 1.03 6.99 2.9a9.82 9.82 0 0 1 2.89 6.99c0 5.45-4.44 9.88-9.89 9.88m8.41-18.29A11.81 11.81 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.89c0 2.1.55 4.14 1.59 5.94L.06 24l6.3-1.65a11.88 11.88 0 0 0 5.68 1.45h.01c6.55 0 11.89-5.34 11.89-11.89a11.82 11.82 0 0 0-3.48-8.41Z"/></svg>
+</a>
+
+<script src="assets/icons.js?v=1"></script>
+<script src="assets/carte.js?v=1"></script>
+<script src="assets/data.js?v=1"></script>
+<script src="assets/app.js?v=1"></script>
+</body>
+</html>
