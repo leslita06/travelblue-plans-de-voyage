@@ -212,7 +212,7 @@
       return '<label><input type="checkbox" name="' + c[0] + '"' + (ST[c[0]] ? ' checked' : '') + '><span class="bx">' + I('check') + '</span>' + c[1] + '</label>';
     }).join('') + '</div></fieldset></form>';
     return '<div class="hero slim"><div class="hero-in"><div class="hero-top"><span class="ref">' + I('user-round') + 'Fiche voyageur · Mme Aïssata Touré</span></div>' +
-      '<h1>Vos préférences, une fois pour toutes</h1><p class="dates">' + I('sparkles') + 'Chaque réponse change le plan à droite, en direct. Mission Paris du 14 au 18 décembre, réunion le 15 à 9 h à La Défense.</p></div></div>' +
+      '<h1>Vos préférences, une fois pour toutes</h1><p class="dates">' + I('sparkles') + 'Chaque réponse change votre plan en direct. Mission Paris du 14 au 18 décembre, réunion le 15 à 9 h à La Défense.</p></div></div>' +
       '<div class="grid pgrid"><div class="col-main">' + card('Préférences du voyageur', 'sliders-horizontal', f, 'flat') + '</div>' +
       '<div class="col-side"><div class="sticky" id="out"></div></div></div>';
   }
