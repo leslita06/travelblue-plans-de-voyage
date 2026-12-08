@@ -129,7 +129,7 @@
 
     h += '<article class="card find"><h2 class="ch">' + I('search') + '<span>Retrouver mon plan</span></h2>' +
       '<p class="mini">Chaque participant a son plan : navette, chambre, atelier, repas. Tapez votre nom.</p>' +
-      '<div class="srch">' + I('search') + '<input id="q" type="search" placeholder="Votre nom, par exemple Touré" autocomplete="off" aria-label="Rechercher un participant"></div>' +
+      '<div class="srch">' + I('search') + '<input id="q" type="search" placeholder="Votre nom : Touré, Koné…" autocomplete="off" aria-label="Rechercher un participant"></div>' +
       '<ul class="people" id="people"></ul></article>';
 
     var nav = Object.keys(D.NAV).map(function (k) {
